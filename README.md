@@ -43,4 +43,4 @@
 
 
 ---
-⭐ **Open to Senior Data Engineer and Data Architect opportunities in Ireland**
+
